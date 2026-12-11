@@ -2,8 +2,6 @@
 
 Code for **RPG: Regional Replay Meets Prompt Graphs for Cross-Site Continual Intima-Media Segmentation**.
 
-Shuo Gao, Jun Xue, Yang Chen, Jingyang Zhang, Meng Yang, and Guangquan Zhou.
-
 RPG is a SAM-based framework for continual multi-site carotid intima-media
 segmentation, consisting of three modules:
 
